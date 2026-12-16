@@ -21,6 +21,16 @@
 
 - Azure Virtual Machine Windows 10, 4 vCPUs
 
-<h2>Installation Steps</h2>
+<h2>High-Level Deployment and Configuration Steps</h2>
+
+- Step 1: Create and Configure the Azure Virtual Machine
+- Step 2: Connect to the Virtual Machine Using Remote Desktop
+- Step 3: Identify the Original Public IP Address
+- Step 4: Download and Install Proton VPN
+- Step 5: Connect to a Proton VPN Server
+- Step 6: Verify the Public IP Address and Geographic Location
+- Step 7: Compare Location-Based Website Results
+
+<h2>Implementation Steps</h2>
 
 Where they at tho!?
