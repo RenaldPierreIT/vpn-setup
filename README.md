@@ -12,14 +12,19 @@
 
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop (RDP)
+- Proton VPN
+- WhatIsMyIPAddress.com
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10 (21H2)
+- Windows 10 Pro (Version 22H2, x64)
 
 <h2>List of Prerequisites</h2>
 
+- Microsoft Azure subscription
 - Azure Virtual Machine Windows 10, 4 vCPUs
+- Proton VPN account
+- Remote Desktop client 
 
 <h2>High-Level Deployment and Configuration Steps</h2>
 
