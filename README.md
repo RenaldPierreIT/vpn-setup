@@ -6,7 +6,9 @@
 <h1>Proton VPN Setup and Configuration</h1>
 </div>
 
-<p>This tutorial demonstrates how to deploy an Azure virtual machine, configure Proton VPN, and observe its impact on public IP addresses and geographic location.</p>
+<p>
+This tutorial demonstrates how to deploy an Azure virtual machine, configure Proton VPN, and observe its impact on public IP addresses, geographic location, and location-based website content.
+</p>
 
 <h2>Environments and Technologies Used</h2>
 
